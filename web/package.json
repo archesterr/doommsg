@@ -14,20 +14,20 @@
     "e2e": "playwright test"
   },
   "dependencies": {
-    "@fontsource-variable/vazirmatn": "^5.3.0",
-    "@noble/ciphers": "^2.4.0",
-    "@noble/curves": "^2.4.0",
+    "@fontsource-variable/vazirmatn": "^5.3.1",
+    "@noble/ciphers": "^2.5.0",
+    "@noble/curves": "^2.5.0",
     "@noble/hashes": "^2.4.0",
-    "idb": "^8.0.3",
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0",
-    "zustand": "^5.0.15"
+    "idb": "^8.0.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zustand": "^5.1.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.63.0",
     "@types/node": "^26.6.4",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.1.1",
     "eslint": "^10.12.0",
